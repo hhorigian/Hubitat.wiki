@@ -1,0 +1,1 @@
+Documentação para o módulo dimmer MolSmart 6CH
