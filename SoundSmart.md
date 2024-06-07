@@ -1,0 +1,1 @@
+Documentação para o Player e Dispositivos SoundSmart
